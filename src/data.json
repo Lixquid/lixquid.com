@@ -12,8 +12,7 @@
                         "catt prints files with rendering or highlighting to make them easier to read for humans, not tooling."
                     ],
                     "tags": ["Go", "Program", "AI-Built"],
-                    "link": "https://github.com/Lixquid/go-catt",
-                    "source": "https://github.com/Lixquid/go-catt",
+                    "link": "https://github.com/lixquid/go-catt",
                     "image": "./src/assets/images/catt.svg",
                     "color": "--color-orange"
                 },
@@ -70,7 +69,7 @@
                     ],
                     "tags": ["React", "Library"],
                     "link": "https://jsr.io/@lixquid/util-react",
-                    "source": "https://github.com/Lixquid/js-lixquid-util-react",
+                    "source": "https://github.com/lixquid/js-lixquid-util-react",
                     "image": "./src/assets/images/utilReact.svg",
                     "color": "--lang-react"
                 },
@@ -106,7 +105,7 @@
                     ],
                     "tags": ["Tool", "AI-Built"],
                     "link": "https://peerchat.lixquid.com",
-                    "source": "https://github.com/Lixquid/app-peerchat",
+                    "source": "https://github.com/lixquid/app-peerchat",
                     "image": "./src/assets/images/peerchat.svg",
                     "color": "--color-blue"
                 },
@@ -215,7 +214,7 @@
                     ],
                     "tags": ["Game", "AI-Built"],
                     "link": "http://eloso-game.lixquid.com/",
-                    "source": "https://github.com/Lixquid/app-eloso-game",
+                    "source": "https://github.com/lixquid/app-eloso-game",
                     "image": "./src/assets/images/elosoGame.svg",
                     "color": "--color-blue"
                 },
@@ -237,7 +236,7 @@
                     ],
                     "tags": ["Game", "AI-Built"],
                     "link": "https://rebelchess-game.lixquid.com/",
-                    "source": "https://github.com/Lixquid/app-rebelchess-game",
+                    "source": "https://github.com/lixquid/app-rebelchess-game",
                     "image": "./src/assets/images/rebelchessGame.svg",
                     "color": "--color-orange"
                 }

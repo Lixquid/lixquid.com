@@ -144,6 +144,17 @@
                     "color": "--color-orange"
                 },
                 {
+                    "title": "OpenSCAD Customizer",
+                    "description": [
+                        "A tool to download, preview, and customize OpenSCAD (parametric 3D) models entirely in your browser."
+                    ],
+                    "tags": ["Tool", "AI-Built"],
+                    "link": "https://openscadcustomizer.lixquid.com",
+                    "source": "https://github.com/Lixquid/app-openscadcustomizer",
+                    "image": "./src/assets/images/openscadCustomizer.svg",
+                    "color": "--color-purple"
+                },
+                {
                     "title": "Color Picker",
                     "description": [
                         "A small app to pick colours from different sources and output them in a variety of formats.",

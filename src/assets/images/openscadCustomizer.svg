@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   version="1.1"
+   id="svg5"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2" />
+  <circle
+     style="fill:none;stroke:#6c71c4;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round"
+     id="path1"
+     cx="22"
+     cy="13"
+     r="8" />
+  <ellipse
+     style="fill:none;stroke:#6c71c4;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round"
+     id="circle1"
+     cx="22"
+     cy="7"
+     rx="4"
+     ry="2" />
+  <ellipse
+     style="fill:none;stroke:#6c71c4;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round"
+     id="ellipse2"
+     cx="0.25833049"
+     cy="-31.552559"
+     rx="4"
+     ry="2"
+     transform="rotate(120)" />
+  <ellipse
+     style="fill:none;stroke:#6c71c4;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round"
+     id="ellipse3"
+     cx="-22.258329"
+     cy="6.5525579"
+     rx="4"
+     ry="2"
+     transform="rotate(-120)" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="M 2,13 H 3"
+     id="path5" />
+  <path
+     style="opacity:1;fill:none;stroke:#6c71c4;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 4,12 v 2"
+     id="path10" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 5,13 h 7"
+     id="path11" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="M 2,16 H 9"
+     id="path12" />
+  <path
+     style="opacity:1;fill:none;stroke:#6c71c4;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 10,15 v 2"
+     id="path13" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 11,16 h 1"
+     id="path14" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="M 2,19 H 6"
+     id="path15" />
+  <path
+     style="opacity:1;fill:none;stroke:#6c71c4;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 7,18 v 2"
+     id="path16" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 8,19 h 4"
+     id="path17" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="M 28,20.75 30,22"
+     id="path19" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="M 16,20.75 14,22"
+     id="path20" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 14,22 8,5"
+     id="path21" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 30,22 -8,5"
+     id="path22" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 28,20.75 -8,5"
+     id="path23" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 22,22 -4,2.5"
+     id="path24" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="M 19,21.375 16,23.25"
+     id="path25" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 22,22 4,2.5"
+     id="path26" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 25,21.375 3,1.875"
+     id="path27" />
+  <path
+     style="opacity:1;fill:none;stroke:#999999;stroke-width:0.5;stroke-linecap:round;paint-order:markers stroke fill"
+     d="m 16,20.75 8,5"
+     id="path28" />
+</svg>
